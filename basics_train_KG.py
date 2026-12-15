@@ -1,0 +1,143 @@
+#num 1 to 100
+num = int(input())
+for i in range (1,num+1):
+    print(i)
+
+#Even numbers between 100
+num = int(input())
+#for i in range (2,num+1,2)
+for i in range (1,num+1):
+    if i%2 == 0 :
+        print(i)
+#2
+#4
+
+#Odd numbers
+num = int(input())
+for i in range(1,num+1,2):
+    print(i)
+
+#1
+#3
+#5
+
+# sum of 1 to n
+n = int(input())
+add = 0
+for i in range (1,n+1):
+    add = add + i
+print(add)   
+
+#3
+#6
+    
+print("Hello", "World")
+#Hello World
+for i in range(5):
+    print(i)
+#0
+# 1
+# 2
+# 3
+# 4
+a = int(input('Enter a value: '))
+
+for i in range(a+1):
+    print(i)
+# Enter a value: 2
+# 0
+# 1
+# 2
+
+a = int(input('Enter a value: '))
+
+for i in range(1 , a+1 , 2 ):
+    print(i)
+# Enter a value: 5
+# 1
+# 3
+# 5
+
+#Tables
+num = int(input("Value:"))
+for i in range(1,11):
+    print(num , "X" , i , "=" , num*i)
+
+#Factorial 
+
+num = int(input())
+fact = 1
+for i in range(1,num+1):
+    fact = fact*i  
+print(fact)
+
+# Count the number digits 
+
+num = int(input("Enter a number greater than 0 :"))
+count = 0
+
+if num == 0:
+    count = 1
+
+while num > 0:
+    count += 1        
+    num = num // 10  
+
+print("Total digits:", count)
+
+num = int(input("Enter a number greater than 0 :"))
+count = 0
+
+ 
+# num = int(input("Enter a number greater than 0 : "))
+# count = 0
+
+# for digit in str(num):
+#     count += 1
+
+# print("Total digits:", count)
+
+# if num == 0:
+    count = 1
+
+while num > 0:
+    count += 1        
+    num = num // 10  
+
+print("Total digits:", count)
+
+# Reverse the digits 
+
+num = int(input())
+
+reverse = 0
+
+#n = input()
+#print(n[::-1])
+
+while num > 0:
+    last_digit = num % 10
+    reverse = reverse * 10 + last_digit
+    num = num // 10
+
+print(reverse)
+
+# Prime numbers
+
+num = int(input("Enter a number :"))
+if num <= 1:
+    print(num, "is not a prime number")
+else:
+    for i in range(2, num): #(2,(num**0.5) +1)
+        if (num % i) == 0:
+            print(num, "is not a prime number")
+            break
+    else:
+        print(num, "is a prime number")
+
+#Printing star 
+num = int(input())
+for i in range (1,num+1):
+    for j in range(1,i+1):
+        print("*", end = " ")
+    print("*" , end =" ")

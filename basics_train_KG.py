@@ -49,9 +49,9 @@ for i in range(a+1):
 # 1
 # 2
 
-a = int(input('Enter a value: '))
+val = int(input('Enter a value: '))
 
-for i in range(1 , a+1 , 2 ):
+for i in range(1 , val+1 , 2 ):
     print(i)
 # Enter a value: 5
 # 1
@@ -134,6 +134,46 @@ else:
             break
     else:
         print(num, "is a prime number")
+
+    # right triangle
+num = int(input())
+
+for i in range(1,num+1):
+    print("*" * i)
+
+# 5
+# *
+# **
+# ***
+# ****
+# *****
+
+    # inverted triangle
+num = int(input())
+
+for i in range(num, 0, -1):
+    print("*" * i)
+
+# 5
+# *****
+# ****
+# ***
+# **
+# *
+
+#Right Aligned triangle 
+num = int(input())
+for i in range (1,num+1):
+    for j in range(1,num-i+1):
+        print(" " , end="")
+    print("*" * i)
+
+# 5
+#     *
+#    **
+#   ***
+#  ****
+# *****
 
 #Printing star 
 num = int(input())

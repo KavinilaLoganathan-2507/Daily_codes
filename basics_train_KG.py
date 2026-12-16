@@ -181,3 +181,53 @@ for i in range (1,num+1):
     for j in range(1,i+1):
         print("*", end = " ")
     print("*" , end =" ")
+
+
+#-----------------------------------------------------------------------------------------------------#
+#seccond largest number in list 
+val = input("Enter spaced numbers :").split()
+sr = sorted(val)
+print(sr[-2])
+
+#min max values of list 
+val = list(map(int, input("Enter spaced numbers : ").split()))
+print("maximum value", max(val))
+print("minimum value", min(val))
+
+# both reminder and qu
+num = int(input("Enter a number"))
+numb = int(input("Enter a number"))
+print(divmod(num,numb))
+
+#powers of values in list 
+
+
+val = list(map(int, input("Enter spaced numbers : ").split()))
+p = int(input("Enter the power : "))
+
+for num in val:
+    print((pow(num, p)))
+
+#abs of list 
+
+val = list(map(int, input("Enter spaced numbers : ").split()))
+for num in val:
+    print((abs(num)))
+
+#average of values in list 
+
+val = list(map(int, input("Enter spaced numbers : ").split()))
+size = len(val)
+avr = sum(val)
+
+print("avg" , avr/size)
+
+
+#find value of 70 in chr 
+
+print(chr(70))
+# Output: F
+
+
+
+#

@@ -228,6 +228,31 @@ print("avg" , avr/size)
 print(chr(70))
 # Output: F
 
+#switch case 
 
+num_1 = (input("Enter first number :"))
+num_2 = (input("Enetr second number:"))
+print("1.absolute of a number")
+print("2.Rounding of")
+print("3.powers")
+print("4.divmod(Quotient, Reminder)")
+print("5.Maximum")
+print("6.Minimum")
+print("7.Sum(addition)")
+n = int(input("Enter the number for executing operation:"))
 
-#
+match n:
+    case 1:
+        print("Absolute values:", abs(int(num_1)), "and", abs(int(num_2)))
+    case 2:
+        print("Rounded values:", round(float(num_1)), "and", round(float(num_2)))
+    case 3:
+        print("Power (num_1 ^ num_2):", pow(int(num_1), (int(num_2))))
+    case 4:
+        print("Quotient and Remainder:", divmod(int(num_1), int(num_2)))
+    case 5:
+        print("Maximum:", max((int(num_1), int(num_2))))
+    case 6:
+        print("Minimum:", min(int(num_1), int(num_2)))
+    case 7:
+        print("Sum:", sum([(int(num_1)), int(num_2)]))

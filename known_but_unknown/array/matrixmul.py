@@ -1,0 +1,25 @@
+A = [
+    [1, 2],
+    [3, 4]
+]
+
+B = [
+    [5, 6],
+    [7, 8]
+]
+
+result = [[0, 0], [0, 0]]
+
+for i in range(2):
+    for j in range(2):
+        for k in range(2):
+            result[i][j] += A[i][k] * B[k][j]
+
+for row in result:
+    print(row)
+
+
+A * B	Element-wise multiplication (NumPy arrays)
+np.matmul(A, B)	Matrix multiplication
+np.dot(A, B)	Matrix multiplication for 2D arrays
+A @ B	Matrix multiplication
